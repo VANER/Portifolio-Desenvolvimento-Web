@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site em Manutenção | WMA Travel</title>
+
+  <!-- Meta Tags -->
+  <meta name="description" content="WMA Travel - Site temporariamente em manutenção. Voltamos em breve com novidades imperdíveis. Entre em contato pelo WhatsApp, Instagram ou E-mail.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon/favicon.ico" type="image/x-icon" />
+
+  <!-- Estilo e Animação -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e0e0e0;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .overlay {
+      max-width: 500px;
+      width: 90%;
+      padding: 2rem;
+      border-radius: 16px;
+      text-align: center;
+      background-color: #1e1e1e;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    .logo {
+      max-width: 180px;
+      width: 50%;
+      height: auto;
+      margin: 0 auto 1.5rem;
+      display: block;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      color: #4db6ac;
+      margin-bottom: 0.8rem;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #ccc;
+      margin: 0.5rem 0;
+      line-height: 1.4;
+    }
+
+    .contact {
+      margin-top: 1.5rem;
+    }
+
+    .contact p {
+      margin: 0.3rem 0;
+      font-weight: bold;
+      color: #4db6ac;
+    }
+
+    .contact a {
+      display: inline-flex;
+      align-items: center;
+      margin: 0.3rem 0;
+      color: #81d4fa;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+      word-break: break-word;
+    }
+
+    .contact a:hover,
+    .contact a:focus {
+      color: #ffffff;
+      text-decoration: underline;
+      outline: none;
+    }
+
+    .contact a img {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 480px) {
+      .overlay {
+        margin: 1rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay" role="main" aria-label="Mensagem de site em manutenção">
+    <!-- Logo com suporte a retina -->
+    <img 
+      src="assets/img/Logotipo.webp"
+      srcset="assets/img/Logotipo.webp 1x, assets/img/Logotipo@2x.webp 2x"
+      alt="Logotipo WMA Travel"
+      class="logo"
+      title="WMA Travel"
+    />
+    <h1>Estamos em manutenção</h1>
+    <p>Nosso site está passando por melhorias para oferecer a você uma experiência ainda mais incrível.</p>
+    <p><strong>Voltamos em breve com novidades imperdíveis!</strong></p>
+
+    <div class="contact">
+      <p style="margin-bottom: 1.2rem;"> <!-- Espaçamento entre linhas -->
+        ✈️ Enquanto isso, <strong>não perca tempo</strong> e garanta agora sua próxima viagem!🌍
+      </p>
+
+      <p style="margin-bottom: 1.2rem;"> <!-- Espaçamento entre linhas -->
+        <strong>Fale com a gente!</strong>
+      </p>
+      
+      <!-- icones com links direcionando para os canais de atendimento  -->
+      <p>
+        <a href="https://wa.me/5531994749679" target="_blank" rel="noopener noreferrer" aria-label="Entrar em contato pelo WhatsApp">
+          <img src="assets/img/Whatssap.png" alt="Ícone do WhatsApp" />
+          WhatsApp
+        </a>
+      </p>
+      <p>
+        <a href="https://instagram.com/wmatravel" target="_blank" rel="noopener noreferrer" aria-label="Visite nosso Instagram">
+          <img src="assets/img/Instagram.png" alt="Ícone do Instagram" />
+          @wmatravel
+        </a>
+      </p>
+      <p>
+        <a href="mailto:contato@wmatravel.com.br" target="_blank" rel="noopener noreferrer" aria-label="Enviar email para contato@wmatravel.com.br">
+          <img src="assets/img/Email.png" alt="Ícone de E-mail" />
+          contato@wmatravel.com.br
+        </a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
+
